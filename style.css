@@ -1,0 +1,14 @@
+:root { --paper: #f1e9da; --ink: #26211c; --soft: #60564a; --seal: #b23428; color-scheme: light dark; }
+@media (prefers-color-scheme: dark) { :root { --paper: #1d1a17; --ink: #efe6d6; --soft: #b6aa98; --seal: #e0675a; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink);
+  font: 17px/1.7 -apple-system, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif; }
+main { max-width: 680px; margin: 0 auto; padding: 48px 16px 80px; }
+h1 { font-family: "Nanum Myeongjo", "AppleMyungjo", serif; font-size: 2rem; margin: .4em 0 .2em; }
+h2 { font-size: 1.15rem; margin-top: 2em; border-bottom: 1px solid color-mix(in srgb, var(--ink) 20%, transparent); padding-bottom: .3em; }
+h3 { font-size: 1rem; margin: 1.4em 0 .2em; }
+a { color: var(--seal); }
+.meta, .back, .links { color: var(--soft); font-size: .92rem; }
+.lead { color: var(--soft); }
+.icon { border-radius: 26px; display: block; }
+ul { padding-left: 1.2em; }
